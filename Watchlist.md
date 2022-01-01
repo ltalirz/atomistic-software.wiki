@@ -1,59 +1,60 @@
 A list of simulation engines that do not yet meet the relevance criterion.
 
-### Simulation engines with 50-100 citations in 2020
-* "terachem" Martinez OR "PetaChem"
+### Simulation engines with 50-100 citations in 2021
+
+* BerkeleyGW Louie (97)
+* ACEMD Fabritiis
+* "newton-x" lischka
 * "ONETEP" Skylaris
-* BerkeleyGW Louie
+* "priroda" "Laikov"
+* "demon2k"
+* qsite schrodinger
 * QMCPACK Kim
 * COLUMBUS Lischka
-* ACEMD Fabritiis
-* "priroda" "Laikov"
-* qsite schrodinger
 * medea "materials design"
-* "newton-x" lischka
 * \"exciting\" \"Draxl\" \"Gulans\" OR \"exciting-code\" OR \"exciting software\"
-
-### Simulation engines with 20-50 citations in 2020
-
-* COSMOS-software 
-* PARSEC Saad
-* RMCprofile Tucker
 * jDFTx Sundararaman
+* pwmat wang
+* "ORAC" Marchi OR Procacci
+
+### Simulation engines with 20-50 citations in 2021
+
+* BAGEL Shiozaki
+* RMCprofile Tucker
+* PARSEC Saad
+* COSMOS-software 
+* empire margraf
 * FLEUR Blügel
 * Qbox Gygi
 * "MCCCS Towhee"
-* WEST https://scholar.google.com/scholar?cites=10135319195087919820&hl=en&as_sdt=0%2C5&as_ylo=2020&as_yhi=2020
+* WEST https://scholar.google.com/scholar?cites=10135319195087919820&hl=en&as_sdt=0%2C5&as_ylo=2021&as_yhi=2021
 * PWPAW OR ATOMPAW Holzwarth
 * BigDFT Genovese
 * CONQUEST "Miyazaki" "Bowler"
 * LibAtoms Csanyi
-* BAGEL Shiozaki
-* Q https://scholar.google.com/scholar?cites=4371251031908136771&hl=en&as_sdt=0%2C5&as_ylo=2020&as_yhi=2020
 * mrcc Ganyecz
 * "ace-molecule"
-* dacapo dft
-* "demon2k"
-* empire margraf
 * exp-t eliav
-* pwmat wang
-* "quantemol-n"
 * rspt alouani OR wills
 * maps scienomics
 * "mdynamix"
 * questaal
 * "galamost"
+* horton Verstraelen
+* "Gollum" Ferrer
+* "Quantum Monte Carlo" "CASINO" 
+* "Jorgensen" "BOSS" "BOSS program" OR "BOSS software" OR "MCPRO" OR "Tirado-Rives"
+* openatom
+
+### Simulation engines with <20 citations in 2020/21
+
+* neci booth
+* Q https://scholar.google.com/scholar?cites=4371251031908136771&hl=en&as_sdt=0%2C5&as_ylo=2021&as_yhi=2021
+* dacapo dft
+* "quantemol-n"
 * "cassandra" maginn
 * music gupta https://scholar.google.com/scholar?hl=en&as_sdt=2005&sciodt=0%2C5&cites=17714024534335639668&scipsc=&as_ylo=2020&as_yhi=2020
-* neci booth
-* horton Verstraelen
-* "ORAC" Marchi OR Procacci
-* "Gollum" Ferrer
 * "openmd"
-* "Quantum Monte Carlo" "CASINO" 
-* \"Jorgensen\" \"BOSS\" \"BOSS program\" OR \"BOSS software\" OR \"MCPRO\" OR \"Tirado-Rives\"
-
-### Simulation engines with <20 citations in 2020
-
 * dftk
 * exabyte.io
 * hilapw
@@ -68,7 +69,6 @@ A list of simulation engines that do not yet meet the relevance criterion.
 * scigress fqs
 * spartan wavefun.com
 * votca-xtp
-* "orac" procacci
 * abin slavicek
 * tuckerman piny
 * imd trebin
@@ -89,7 +89,6 @@ A list of simulation engines that do not yet meet the relevance criterion.
 * MPQC Janssen
 * MOIL Elber
 * Smeagol Lambert
-* DFTB+
 * "gSAFT"
 * ERKALE Lehtola
 * S / PHI / nX Boeck
@@ -109,7 +108,6 @@ A list of simulation engines that do not yet meet the relevance criterion.
 * Hondoplus
 * ampac semichem
 * abalone "agile molecule"
-* openatom
 * GOMC nejahi
 * "mrchem"
 * "ezDyson"
@@ -124,6 +122,7 @@ A list of simulation engines that do not yet meet the relevance criterion.
 * x2dhf
 * sparrow qcscine
 * "LSDalton"
+* "hande-qmc"
 
 ### Out of scope
 
