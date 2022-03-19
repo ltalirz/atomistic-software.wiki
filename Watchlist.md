@@ -16,7 +16,6 @@ A list of simulation engines that do not yet meet the relevance criterion.
 * jDFTx Sundararaman
 * pwmat wang
 * "ORAC" Marchi OR Procacci
-* "Perturbo" "Bernardi"
 
 ### Simulation engines with 20-50 citations in 2021
 
@@ -46,6 +45,7 @@ A list of simulation engines that do not yet meet the relevance criterion.
 * "Quantum Monte Carlo" "CASINO" 
 * "Jorgensen" "BOSS" "BOSS program" OR "BOSS software" OR "MCPRO" OR "Tirado-Rives"
 * openatom
+* "Perturbo" "Bernardi"
 
 ### Simulation engines with <20 citations in 2020/21
 
