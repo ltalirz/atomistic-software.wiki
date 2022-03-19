@@ -16,6 +16,7 @@ A list of simulation engines that do not yet meet the relevance criterion.
 * jDFTx Sundararaman
 * pwmat wang
 * "ORAC" Marchi OR Procacci
+* "Perturbo" "Bernardi"
 
 ### Simulation engines with 20-50 citations in 2021
 
