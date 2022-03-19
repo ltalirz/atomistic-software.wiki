@@ -46,6 +46,7 @@ A list of simulation engines that do not yet meet the relevance criterion.
 * "Jorgensen" "BOSS" "BOSS program" OR "BOSS software" OR "MCPRO" OR "Tirado-Rives"
 * openatom
 * "Perturbo" "Bernardi"
+* "PAOFLOW" "Nardelli"
 
 ### Simulation engines with <20 citations in 2020/21
 
