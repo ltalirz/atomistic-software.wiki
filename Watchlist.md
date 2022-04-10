@@ -1,4 +1,4 @@
-A list of simulation engines that do not yet meet the relevance criterion.
+A list of simulation engines that do not yet meet the relevance criterion of 100 citations/year.
 
 ### Simulation engines with 50-100 citations in 2021
 
