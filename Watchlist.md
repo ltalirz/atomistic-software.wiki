@@ -125,6 +125,7 @@ A list of simulation engines that do not yet meet the relevance criterion.
 * sparrow qcscine
 * "LSDalton"
 * "hande-qmc"
+* chronusq
 
 ### Out of scope
 
