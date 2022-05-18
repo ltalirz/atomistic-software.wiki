@@ -1,6 +1,6 @@
 A list of simulation engines that do not yet meet the relevance criterion of 100 citations/year.
 
-In contrast to atomistic.software, this watchlist does not aim to be exhaustive.
+In contrast to the atomistic.software collection, this watchlist does not aim to be exhaustive.
 
 ### Simulation engines with 50-100 citations in 2021
 
