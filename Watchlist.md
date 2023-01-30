@@ -2,131 +2,129 @@ A list of simulation engines that do not yet meet the relevance criterion of 100
 
 In contrast to the atomistic.software collection, this watchlist does not aim to be exhaustive.
 
-### Simulation engines with 50-100 citations in 2021
+### Simulation engines with 50-100 citations in 2022
 
-* ACEMD Fabritiis
-* "newton-x" lischka
-* "ONETEP" Skylaris
-* "priroda" "Laikov"
-* "demon2k"
-* qsite schrodinger
-* QMCPACK Kim
-* COLUMBUS Lischka
-* medea "materials design"
-* \"exciting\" \"Draxl\" \"Gulans\" OR \"exciting-code\" OR \"exciting software\"
-* jDFTx Sundararaman
-* pwmat wang
-* "ORAC" Marchi OR Procacci
+* "priroda" "Laikov" (93)
+* pwmat wang (89)
+* medea "materials design" (88)
+* "qsite" OR "q-site" schrodinger (86)
+* "newton-x" lischka (85)
+* ACEMD Fabritiis (77)
+* "demon2k" (72)
+* jDFTx Sundararaman (70)
+* \"exciting\" \"Draxl\" \"Gulans\" OR \"exciting-code\" OR \"exciting software\" (65)
+* "spartan" "wavefun.com" (64)
+* "ONETEP" Skylaris (53)
+* QMCPACK Kim (54)
+* COLUMBUS Lischka (58)
+* "FLEUR" "Blügel" (54)
+* LibAtoms Csanyi (50)
+* "mrcc" "Ganyecz" (52)
 
-### Simulation engines with 20-50 citations in 2021
+### Simulation engines with 20-50 citations in 2022
 
-* BAGEL Shiozaki
-* RMCprofile Tucker
-* PARSEC Saad
-* COSMOS-software 
-* empire margraf
-* FLEUR Blügel
-* Qbox Gygi
-* "MCCCS Towhee"
-* WEST https://scholar.google.com/scholar?cites=10135319195087919820&hl=en&as_sdt=0%2C5&as_ylo=2021&as_yhi=2021
-* PWPAW OR ATOMPAW Holzwarth
-* BigDFT Genovese
-* CONQUEST "Miyazaki" "Bowler"
-* LibAtoms Csanyi
-* mrcc Ganyecz
-* "ace-molecule"
-* exp-t eliav
-* rspt alouani OR wills
-* maps scienomics
-* "mdynamix"
-* questaal
-* "galamost"
-* horton Verstraelen
-* "Gollum" Ferrer
-* "Quantum Monte Carlo" "CASINO" 
-* "Jorgensen" "BOSS" "BOSS program" OR "BOSS software" OR "MCPRO" OR "Tirado-Rives"
-* openatom
-* "Perturbo" "Bernardi"
-* "PAOFLOW" "Nardelli"
+* "ace-molecule" (45)
+* "ORAC" Marchi OR Procacci (44)
+* "Quantum Monte Carlo" "CASINO" (43)
+* BAGEL Shiozaki (43)
+* dftk (42)
+* "RMCprofile" "Tucker" (41)
+* "Perturbo" "Bernardi" (40)
+* CONQUEST "Miyazaki" "Bowler" (40)
+* "Gollum" Ferrer (40)
+* "Jorgensen" "BOSS" "BOSS program" OR "BOSS software" OR "MCPRO" OR "Tirado-Rives" (38)
+* PARSEC Saad (32)
+* "neci" "booth" (30)
+* COSMOS-software (23)
+* WEST (35) https://scholar.google.com/scholar?cites=10135319195087919820&hl=en&as_sdt=0%2C5&as_ylo=2022&as_yhi=2022
+* PWPAW OR ATOMPAW Holzwarth (25)
+* BigDFT Genovese (30)
+* maps scienomics (34)
+* "mdynamix" (27)
+* questaal (26)
+* "galamost" (27)
+* horton Verstraelen (20)
+* Q (21) https://scholar.google.com/scholar?cites=4371251031908136771&hl=en&as_sdt=0%2C5&as_ylo=2022&as_yhi=2022
+* "quantemol-n" (22)
+* "openmd" (21)
+* samson samson-connect.net (21)
+* serenity unsleber (21)
 
-### Simulation engines with <20 citations in 2020/21
+### Simulation engines with <20 citations in 2022
 
-* neci booth
-* Q https://scholar.google.com/scholar?cites=4371251031908136771&hl=en&as_sdt=0%2C5&as_ylo=2021&as_yhi=2021
-* dacapo dft
-* "quantemol-n"
-* "cassandra" maginn
-* music gupta https://scholar.google.com/scholar?hl=en&as_sdt=2005&sciodt=0%2C5&cites=17714024534335639668&scipsc=&as_ylo=2020&as_yhi=2020
-* "openmd"
-* dftk
-* exabyte.io
-* hilapw
-* helfem
-* freeon challacombe
-* openatom kale
-* phase0 azuma nims
-* pqs pqs-chem
-* pyquante
-* rmg "real-space multigrid"
-* samson samson-connect.net
-* scigress fqs
-* spartan wavefun.com
-* votca-xtp
-* abin slavicek
-* tuckerman piny
-* imd trebin
-* macsimus
-* moldy refson
-* "moscito" md
-* "ms2" vrabec
-* "multipurpose simulation code" snurr
-* "sagemd"
-* "smmp" hansmann
-* hotbit koskinen
-* aimpro
-* seqquest
-* cadpac
-* "ASW program package"
-* MADNESS https://scholar.google.com/scholar?cites=6215247752500065470&hl=en&as_sdt=0%2C5&as_ylo=2020&as_yhi=2020
-* NRLMOL Pederson
-* MPQC Janssen
-* MOIL Elber
-* Smeagol Lambert
-* "gSAFT"
-* ERKALE Lehtola
-* S / PHI / nX Boeck
-* "PLATO" Horsfield DFT
-* "FEASST" Hatch
-* "DL Monte" purton
-* Bartlett \"ACES III\" OR \"ACES II\" OR \"ACES4\"
-* perturbo bernardi
-* "pyquante" OR "pyquante2" muller
-*  wiki.fysik.dtu.dk/asap
-* ergoscf
-* protomol Matthey
-* "protoms"
-* "siremol"
-* "rmgdft"
-* "CP-PAW"
-* Hondoplus
-* ampac semichem
-* abalone "agile molecule"
-* GOMC nejahi
-* "mrchem"
-* "ezDyson"
-* juliachem
-* molgw
-* serenity neugebauer
-* veloxchem
-* "m-sparc"
-* pwdft.jl
-* "dft-fe" gavini
-* HelFEM
-* x2dhf
-* sparrow qcscine
-* "LSDalton"
-* "hande-qmc"
-* chronusq
+* "dacapo" "dft" (19)
+* molgw (19)
+* openatom (18)
+* "PAOFLOW" "Nardelli" (17)
+* rspt alouani OR wills (16)
+* exp-t eliav (15)
+* "MCCCS Towhee" (19)
+* Qbox Gygi (19)
+* "ms2" vrabec (18)
+* Smeagol Lambert (17)
+* "gSAFT" (15)
+* scigress fqs (15)
+* "cassandra" maginn (16)
+* "aimpro" (16)
+* "dft-fe" gavini (16)
+* imd trebin (14)
+* NRLMOL Pederson (13)
+* veloxchem (12)
+* "LSDalton" (12)
+* abin slavicek (11)
+* empire margraf semiempirical
+* music gupta (10) https://scholar.google.com/scholar?hl=en&as_sdt=2005&sciodt=0%2C5&cites=17714024534335639668&scipsc=&as_ylo=2022&as_yhi=2022
+* exabyte.io (5)
+* hilapw (10)
+* helfem (3)
+* freeon challacombe (2)
+* "phase/0" azuma nims (9)
+* "pqs-chem" (1)
+* pyquante (8)
+* rmg "real-space multigrid" (5)
+* votca-xtp (8)
+* tuckerman piny (2)
+* macsimus (4)
+* moldy refson (9)
+* "moscito" md (2)
+* "multipurpose simulation code" snurr (4)
+* "sagemd" (1)
+* "smmp" hansmann (1)
+* hotbit koskinen (2)
+* seqquest (8)
+* cadpac (8)
+* "ASW program package" (0)
+* MADNESS (10) https://scholar.google.com/scholar?cites=6215247752500065470&hl=en&as_sdt=0%2C5&as_ylo=2022&as_yhi=2022
+* MPQC Janssen (0)
+* MOIL Elber (1)
+* ERKALE Lehtola (9)
+* "SPHInX" "DFT" Boeck (3)
+* "PLATO" Horsfield DFT (4)
+* "FEASST" Hatch (2)
+* "DL Monte" purton (5)
+* Bartlett \"ACES III\" OR \"ACES II\" OR \"ACES4\" (7)
+* "pyquante" OR "pyquante2" muller (5)
+* wiki.fysik.dtu.dk/asap (3)
+* ergoscf (9)
+* protomol Matthey (0)
+* "protoms" (2)
+* "siremol" (3)
+* "rmgdft" (6)
+* "CP-PAW" (4)
+* Hondoplus (0)
+* ampac semichem (8)
+* abalone "agile molecule" (0)
+* GOMC nejahi (5)
+* "mrchem" (8)
+* "ezDyson" (10)
+* juliachem (3)
+* "m-sparc" matlab (7)
+* pwdft.jl (2)
+* HelFEM (3)
+* x2dhf (1)
+* sparrow qcscine (6)
+* "hande-qmc" (8)
+* chronusq (6)
 
 ### Out of scope
 
