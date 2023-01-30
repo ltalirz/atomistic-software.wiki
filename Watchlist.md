@@ -5,7 +5,7 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 ### Simulation engines with 50-100 citations in 2022
 
 * "priroda" "Laikov" (93)
-* pwmat wang (89)
+* pwmat wang (89) / "pwmat" (92)
 * medea "materials design" (88)
 * "qsite" OR "q-site" schrodinger (86)
 * "newton-x" lischka (85)
@@ -14,11 +14,11 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * jDFTx Sundararaman (70)
 * \"exciting\" \"Draxl\" \"Gulans\" OR \"exciting-code\" OR \"exciting software\" (65)
 * "spartan" "wavefun.com" (64)
-* "ONETEP" Skylaris (53)
-* QMCPACK Kim (54)
+* "ONETEP" Skylaris (53) / "ONETEP" (80)
+* QMCPACK Kim (54) / "QMCPACK" (79)
 * COLUMBUS Lischka (58)
 * "FLEUR" "Blügel" (54)
-* LibAtoms Csanyi (50)
+* LibAtoms Csanyi (50) / "libatoms" (53)
 * "mrcc" "Ganyecz" (52)
 
 ### Simulation engines with 20-50 citations in 2022
