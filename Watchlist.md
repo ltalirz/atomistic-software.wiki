@@ -4,7 +4,6 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 
 ### Simulation engines with 50-100 citations in 2021
 
-* BerkeleyGW Louie (97)
 * ACEMD Fabritiis
 * "newton-x" lischka
 * "ONETEP" Skylaris
