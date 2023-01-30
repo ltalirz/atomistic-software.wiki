@@ -134,3 +134,4 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * yaff (ff test code)
 * atomistica, KIM (interatomic potentials library used by other simulation engines, e.g. lammps)
 * ASE (uses external simulation engines)
+* AiiDA (uses external simulation engines)
