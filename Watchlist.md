@@ -74,6 +74,7 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * abin slavicek (11)
 * empire margraf semiempirical
 * music gupta (10) https://scholar.google.com/scholar?hl=en&as_sdt=2005&sciodt=0%2C5&cites=17714024534335639668&scipsc=&as_ylo=2022&as_yhi=2022
+* "beijing density functional" (10)
 * exabyte.io (5)
 * hilapw (10)
 * helfem (3)
