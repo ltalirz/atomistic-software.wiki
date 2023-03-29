@@ -66,6 +66,7 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * scigress fqs (15)
 * "cassandra" maginn (16)
 * "aimpro" (16)
+* "rescu" "guo" "dft" (16)
 * "dft-fe" gavini (16)
 * imd trebin (14)
 * NRLMOL Pederson (13)
