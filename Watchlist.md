@@ -4,10 +4,10 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 
 ### Simulation engines with 50-100 citations in 2022
 
-* "priroda" "Laikov" (93)
-* pwmat wang (89) / "pwmat" (92)
-* medea "materials design" (88)
-* "qsite" OR "q-site" schrodinger (86)
+* "priroda" "Laikov" (95)
+* medea "materials design" (92)
+* "qsite" OR "q-site" schrodinger (82)
+* "pwmat" wang (84) 
 * "newton-x" lischka (85)
 * ACEMD Fabritiis (77)
 * "demon2k" (72)
