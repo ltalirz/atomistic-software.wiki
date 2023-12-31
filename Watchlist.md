@@ -127,6 +127,7 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * sparrow qcscine (6)
 * "hande-qmc" (8)
 * chronusq (6)
+* pwdft bylaska (2)
 
 ### Out of scope
 
