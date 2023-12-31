@@ -43,6 +43,7 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * "mdynamix" (27)
 * questaal (26)
 * "galamost" (27)
+* FLOSIC (25)
 * horton Verstraelen (20)
 * Q (21) https://scholar.google.com/scholar?cites=4371251031908136771&hl=en&as_sdt=0%2C5&as_ylo=2022&as_yhi=2022
 * "quantemol-n" (22)
