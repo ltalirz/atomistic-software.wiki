@@ -4,9 +4,7 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 
 ### Simulation engines with 50-100 citations in 2022
 
-* "priroda" "Laikov" (95)
-* medea "materials design" (92)
-* "qsite" OR "q-site" schrodinger (82)
+* "priroda" "Laikov" (109)  - happy to add, but documentation web site is down http://wt.knc.ru/wiki/index.php/Priroda_Documentation
 * "pwmat" wang (84) 
 * "newton-x" lischka (85)
 * ACEMD Fabritiis (77)
@@ -140,3 +138,4 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * atomistica, KIM (interatomic potentials library used by other simulation engines, e.g. lammps)
 * ASE (uses external simulation engines)
 * AiiDA (uses external simulation engines)
+* Medea "Materials Design" (software environment using VASP)
