@@ -1,18 +1,17 @@
-A list of simulation engines that do not yet meet the relevance criterion of 100 citations/year.
+A list of simulation engines that do not yet meet the relevance criterion of 50 citations/year.
 
 In contrast to the atomistic.software collection, this watchlist does not aim to be exhaustive.
 
-### Simulation engines with 50-100 citations in 2022
+### Simulation engines with >50 citations in 2022 (to be added to the list)
 
-* "priroda" "Laikov" (109)  - happy to add, but documentation web site is down http://wt.knc.ru/wiki/index.php/Priroda_Documentation
+- [ ] "priroda" "Laikov" (109)  - happy to add, but documentation web site is down http://wt.knc.ru/wiki/index.php/Priroda_Documentation
 
-* \"exciting\" \"Draxl\" \"Gulans\" OR \"exciting-code\" OR \"exciting software\" (65)
-* "spartan" "wavefun.com" (64)
-* "ONETEP" Skylaris (53) / "ONETEP" (80)
-* QMCPACK Kim (54) / "QMCPACK" (79)
-* COLUMBUS Lischka (58)
-* LibAtoms Csanyi (50) / "libatoms" (53)
-* "mrcc" "Ganyecz" (52)
+- [ ] "spartan" "wavefun.com" (64)
+- [ ] "ONETEP" Skylaris (53) / "ONETEP" (80)
+- [ ] QMCPACK Kim (54) / "QMCPACK" (79)
+- [ ] COLUMBUS Lischka (58)
+- [ ] LibAtoms Csanyi (50) / "libatoms" (53)
+- [ ] "mrcc" "Ganyecz" (52)
 
 ### Simulation engines with 20-50 citations in 2022
 
