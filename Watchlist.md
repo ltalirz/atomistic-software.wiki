@@ -6,15 +6,11 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 
 * "priroda" "Laikov" (109)  - happy to add, but documentation web site is down http://wt.knc.ru/wiki/index.php/Priroda_Documentation
 
-* ACEMD Fabritiis (77)
-* "demon2k" (72)
-* jDFTx Sundararaman (70)
 * \"exciting\" \"Draxl\" \"Gulans\" OR \"exciting-code\" OR \"exciting software\" (65)
 * "spartan" "wavefun.com" (64)
 * "ONETEP" Skylaris (53) / "ONETEP" (80)
 * QMCPACK Kim (54) / "QMCPACK" (79)
 * COLUMBUS Lischka (58)
-* "FLEUR" "Blügel" (54)
 * LibAtoms Csanyi (50) / "libatoms" (53)
 * "mrcc" "Ganyecz" (52)
 
