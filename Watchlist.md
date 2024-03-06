@@ -5,8 +5,7 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 ### Simulation engines with 50-100 citations in 2022
 
 * "priroda" "Laikov" (109)  - happy to add, but documentation web site is down http://wt.knc.ru/wiki/index.php/Priroda_Documentation
-* "pwmat" wang (84) 
-* "newton-x" lischka (85)
+
 * ACEMD Fabritiis (77)
 * "demon2k" (72)
 * jDFTx Sundararaman (70)
@@ -139,3 +138,4 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * ASE (uses external simulation engines)
 * AiiDA (uses external simulation engines)
 * Medea "Materials Design" (software environment using VASP)
+* "Newton-X" Lischka ([framework for non-adiabatic dynamics](https://newtonx.org/), interfaced with a variety of engines)
