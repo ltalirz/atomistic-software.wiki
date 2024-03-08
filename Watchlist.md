@@ -6,7 +6,6 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 
 - [ ] "priroda" "Laikov" (109)  - happy to add, but documentation web site is down http://wt.knc.ru/wiki/index.php/Priroda_Documentation
 
-- [ ] "spartan" "wavefun.com" (64)
 - [ ] "ONETEP" Skylaris (53) / "ONETEP" (80)
 - [ ] QMCPACK Kim (54) / "QMCPACK" (79)
 - [ ] COLUMBUS Lischka (58)
@@ -132,5 +131,6 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * atomistica, KIM (interatomic potentials library used by other simulation engines, e.g. lammps)
 * ASE (uses external simulation engines)
 * AiiDA (uses external simulation engines)
-* Medea "Materials Design" (software environment using VASP)
+* Medea "Materials Design" (software environment using VASP/LAMMPS engines)
 * "Newton-X" Lischka ([framework for non-adiabatic dynamics](https://newtonx.org/), interfaced with a variety of engines)
+* "spartan" "wavefun.com" (uses Q-Chem for QM calculations)
