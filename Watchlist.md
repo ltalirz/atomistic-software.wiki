@@ -6,7 +6,6 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 
 - [ ] "priroda" "Laikov" (109)  - happy to add, but documentation web site is down http://wt.knc.ru/wiki/index.php/Priroda_Documentation
 
-- [ ] QMCPACK Kim (54) / "QMCPACK" (79)
 - [ ] COLUMBUS Lischka (58)
 - [ ] LibAtoms Csanyi (50) / "libatoms" (53)
 - [ ] "mrcc" "Ganyecz" (52)
