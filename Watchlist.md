@@ -6,47 +6,44 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 
 - [ ] "priroda" "Laikov" (109)  - happy to add, but documentation web site is down http://wt.knc.ru/wiki/index.php/Priroda_Documentation
 
-- [ ] LibAtoms Csanyi (50) / "libatoms" (53)
-- [ ] "mrcc" "Ganyecz" (52)
 
 ### Simulation engines with 20-50 citations in 2022
 
-* "ace-molecule" (45)
-* "ORAC" Marchi OR Procacci (44)
-* "Quantum Monte Carlo" "CASINO" (43)
-* BAGEL Shiozaki (43)
-* dftk (42)
-* "RMCprofile" "Tucker" (41)
-* "Perturbo" "Bernardi" (40)
-* CONQUEST "Miyazaki" "Bowler" (40)
-* "Gollum" Ferrer (40)
-* "Jorgensen" "BOSS" "BOSS program" OR "BOSS software" OR "MCPRO" OR "Tirado-Rives" (38)
-* PARSEC Saad (32)
-* "neci" "booth" (30)
-* COSMOS-software (23)
-* WEST (35) https://scholar.google.com/scholar?cites=10135319195087919820&hl=en&as_sdt=0%2C5&as_ylo=2022&as_yhi=2022
-* PWPAW OR ATOMPAW Holzwarth (25)
-* BigDFT Genovese (30)
-* maps scienomics (34)
-* "mdynamix" (27)
+* "mrcc" "Ganyecz" (45)
+* "ace-molecule" (47)
+* "ORAC" Marchi OR Procacci (39)
+* "Quantum Monte Carlo" "CASINO" (41)
+* BAGEL Shiozaki (39)
+* dftk (40)
+* "RMCprofile" "Tucker" (43)
+* "Perturbo" "Bernardi" (35)
+* CONQUEST "Miyazaki" "Bowler" (36)
+* "Gollum" Ferrer (42)
+* "Jorgensen" "BOSS" "BOSS program" OR "BOSS software" OR "MCPRO" OR "Tirado-Rives" (36)
+* PARSEC Saad (33)
+* "neci" "booth" (28)
+* WEST (33) https://scholar.google.com/scholar?cites=10135319195087919820&hl=en&as_sdt=0%2C5&as_ylo=2022&as_yhi=2022
+* PWPAW OR ATOMPAW Holzwarth (26)
+* BigDFT Genovese (27)
+* maps "scienomics" (39)
+* "mdynamix" (26)
 * questaal (26)
-* "galamost" (27)
-* FLOSIC (25)
-* horton Verstraelen (20)
+* "galamost" (25)
 * Q (21) https://scholar.google.com/scholar?cites=4371251031908136771&hl=en&as_sdt=0%2C5&as_ylo=2022&as_yhi=2022
-* "quantemol-n" (22)
-* "openmd" (21)
-* samson samson-connect.net (21)
-* serenity unsleber (21)
+* "openmd" (25)
+* samson samson-connect.net (20)
 
 ### Simulation engines with <20 citations in 2022
 
 * "dacapo" "dft" (19)
+* "quantemol-n" (19)
 * molgw (19)
 * openatom (18)
+* horton Verstraelen (18)
 * "PAOFLOW" "Nardelli" (17)
 * rspt alouani OR wills (16)
 * exp-t eliav (15)
+* "FLOSIC" (15)
 * "MCCCS Towhee" (19)
 * Qbox Gygi (19)
 * "ms2" vrabec (18)
@@ -57,8 +54,10 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * "aimpro" (16)
 * "rescu" "guo" "dft" (16)
 * "dft-fe" gavini (16)
+* "quip" "csanyi"
 * imd trebin (14)
 * NRLMOL Pederson (13)
+* "serenity" "unsleber" (13)
 * veloxchem (12)
 * "LSDalton" (12)
 * abin slavicek (11)
@@ -118,6 +117,7 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * "hande-qmc" (8)
 * chronusq (6)
 * pwdft bylaska (2)
+* "[COSMOS](http://cosmos-software.de/)" "U Sternberg" (2)
 
 ### Out of scope
 
