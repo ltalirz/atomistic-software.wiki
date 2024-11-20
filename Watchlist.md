@@ -5,35 +5,35 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 ### Simulation engines with >50 citations in 2023 (to be added to the list)
 
 - [ ] "priroda" "Laikov" (109)  - happy to add, but documentation web site is down http://wt.knc.ru/wiki/index.php/Priroda_Documentation
-
+- [ ]  "Quantum Monte Carlo" "CASINO" (60)
 
 ### Simulation engines with 20-50 citations in 2023
 
 * ["mrcc" "Ganyecz"](https://scholar.google.com/scholar?q=%22mrcc%22+%22Ganyecz%22&hl=en&as_sdt=0%2C5&as_ylo=2023&as_yhi=2023) (48)
-* "ace-molecule" (47)
-* "ORAC" Marchi OR Procacci (39)
-* "Quantum Monte Carlo" "CASINO" (41)
-* BAGEL Shiozaki (39)
-* dftk (40)
-* "RMCprofile" "Tucker" (43)
-* "Perturbo" "Bernardi" (35)
-* CONQUEST "Miyazaki" "Bowler" (36)
-* "Gollum" Ferrer (42)
-* "Jorgensen" "BOSS" "BOSS program" OR "BOSS software" OR "MCPRO" OR "Tirado-Rives" (36)
-* PARSEC Saad (33)
+* "openmd" (48)
+* "ORAC" Marchi OR Procacci (46)
+* "Gollum" Ferrer (44)
+* PWPAW OR ATOMPAW Holzwarth (41)
+* BAGEL Shiozaki (41)
+* questaal (40)
+* "Perturbo" "Bernardi" (40)
+* "ace-molecule" (37)
+* "dftk" (24)
+* "RMCprofile" "Tucker" (39)
+* CONQUEST "Miyazaki" "Bowler" (37)
+* "Jorgensen" "BOSS" "BOSS program" OR "BOSS software" OR "MCPRO" OR "Tirado-Rives" (39)
+* PARSEC Saad (35)
 * "neci" "booth" (28)
-* WEST (33) https://scholar.google.com/scholar?cites=10135319195087919820&hl=en&as_sdt=0%2C5&as_ylo=2022&as_yhi=2022
-* PWPAW OR ATOMPAW Holzwarth (26)
-* BigDFT Genovese (27)
-* maps "scienomics" (39)
-* "mdynamix" (26)
-* questaal (26)
-* "galamost" (25)
-* Q (21) https://scholar.google.com/scholar?cites=4371251031908136771&hl=en&as_sdt=0%2C5&as_ylo=2022&as_yhi=2022
-* "openmd" (25)
-* samson samson-connect.net (20)
+* WEST (32) https://scholar.google.com/scholar?cites=10135319195087919820&hl=en&as_sdt=0%2C5&as_ylo=2022&as_yhi=2022
+* "BigDFT" (38)
+* "mdynamix" (23)
+* "galamost" (30)
+* samson samson-connect.net (24)
 
 ### Simulation engines with <20 citations in 2023
+
+* maps "scienomics" (19)
+* Q (14) https://scholar.google.com/scholar?cites=4371251031908136771&hl=en&as_sdt=0%2C5&as_ylo=2023&as_yhi=2023
 
 * "dacapo" "dft" (19)
 * "quantemol-n" (19)
