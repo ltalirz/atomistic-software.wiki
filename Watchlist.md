@@ -9,7 +9,7 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 
 ### Simulation engines with 20-50 citations in 2023
 
-* "mrcc" "Ganyecz" (45)
+* ["mrcc" "Ganyecz"](https://scholar.google.com/scholar?q=%22mrcc%22+%22Ganyecz%22&hl=en&as_sdt=0%2C5&as_ylo=2023&as_yhi=2023) (48)
 * "ace-molecule" (47)
 * "ORAC" Marchi OR Procacci (39)
 * "Quantum Monte Carlo" "CASINO" (41)
