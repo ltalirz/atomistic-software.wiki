@@ -33,7 +33,7 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * "openmd" (25)
 * samson samson-connect.net (20)
 
-### Simulation engines with <20 citations in 2022
+### Simulation engines with <20 citations in 2023
 
 * "dacapo" "dft" (19)
 * "quantemol-n" (19)
