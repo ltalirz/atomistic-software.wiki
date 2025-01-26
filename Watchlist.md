@@ -46,7 +46,7 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * maps "scienomics" (19)
 * Q (14) https://scholar.google.com/scholar?cites=4371251031908136771&hl=en&as_sdt=0%2C5&as_ylo=2023&as_yhi=2023
 
-* ABACUS https://scholar.google.com/scholar?hl=en&as_sdt=2005&sciodt=0%2C5&cites=3988416339689097170&scipsc=&as_ylo=2023&as_yhi=2023
+* ABACUS https://scholar.google.com/scholar?cites=4751737877778511114&as_sdt=2005&sciodt=0,5&hl=en (19)
 * "dacapo" "dft" (19)
 * "quantemol-n" (16)
 * openatom (14)
