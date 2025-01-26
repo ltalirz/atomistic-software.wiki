@@ -50,7 +50,6 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * "dacapo" "dft" (19)
 * "quantemol-n" (16)
 * openatom (14)
-
 * rspt alouani OR wills (16)
 * Smeagol Lambert (10)
 * "gSAFT" (7)
@@ -61,7 +60,6 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * imd trebin (9)
 * "serenity" "unsleber" (17)
 * veloxchem (14)
-
 * "LSDalton" (12)
 * abin slavicek (11)
 * empire margraf semiempirical
