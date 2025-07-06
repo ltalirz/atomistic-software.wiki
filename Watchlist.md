@@ -5,7 +5,6 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 ### Simulation engines with >50 citations in 2023 (to be added to the list)
 
 - [ ] "priroda" "Laikov" (109)  - happy to add, but documentation web site is down http://wt.knc.ru/wiki/index.php/Priroda_Documentation
-- [ ]  "Quantum Monte Carlo" "CASINO" (60)
 
 ### Simulation engines with 20-50 citations in 2023
 
