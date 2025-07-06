@@ -5,7 +5,6 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 ### Simulation engines with >50 citations in 2024 (to be added to the list)
 
 - [ ] "priroda" "Laikov" (109)  - happy to add, but documentation web site is down http://wt.knc.ru/wiki/index.php/Priroda_Documentation
-* WEST (63) https://scholar.google.com/scholar?cites=10135319195087919820&hl=en&as_sdt=0%2C5&as_ylo=2024&as_yhi=2024
 * "openmd" (60)
 * ["mrcc" "Ganyecz"](https://scholar.google.com/scholar?q=%22mrcc%22+%22Ganyecz%22&hl=en&as_sdt=0%2C5&as_ylo=2023&as_yhi=2023) (53)
 * "Perturbo" "Bernardi" (53)
