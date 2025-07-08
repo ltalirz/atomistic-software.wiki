@@ -45,6 +45,7 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 
 ### Simulation engines with <20 citations in 2023 (still to be updated)
 
+- torchsim cohen (2)
 - "molly.jl" (3)
 * Q (10) https://scholar.google.com/scholar?cites=4371251031908136771&hl=en&as_sdt=0%2C5&as_ylo=2024&as_yhi=2024
 * NRLMOL Pederson (13)
