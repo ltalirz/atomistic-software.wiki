@@ -5,8 +5,6 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 ### Simulation engines with >50 citations in 2024 (to be added to the list)
 
 - [ ] "priroda" "Laikov" (109)  - happy to add, but documentation web site is down http://wt.knc.ru/wiki/index.php/Priroda_Documentation
-* "Perturbo" "Bernardi" (53)
-* "RMCprofile" "Tucker" (51)
 
 
 
@@ -141,3 +139,4 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * Medea "Materials Design" (software environment using VASP/LAMMPS engines)
 * "Newton-X" Lischka ([framework for non-adiabatic dynamics](https://newtonx.org/), interfaced with a variety of engines)
 * "spartan" "wavefun.com" (uses Q-Chem for QM calculations)
+* "RMCprofile" "Tucker" (reverse Monte Carlo, no energy function)
