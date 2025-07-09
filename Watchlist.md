@@ -39,6 +39,8 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * maps "scienomics" (35)
 * openatom (26)
 * "beijing density functional" (24)
+* ABACUS (39) https://scholar.google.com/scholar?hl=en&as_sdt=2005&sciodt=0%2C5&cites=4751737877778511114&scipsc=&as_ylo=2024&as_yhi=2024
+
 
 ### Simulation engines with <20 citations in 2023 (still to be updated)
 
@@ -56,8 +58,6 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * pyquante (6)
 * "openmd" "gezelter" (3)
 
-
-* ABACUS https://scholar.google.com/scholar?cites=4751737877778511114&as_sdt=2005&sciodt=0,5&hl=en (19)
 * rspt alouani OR wills (16)
 * Smeagol Lambert (10)
 * "gSAFT" (7)
