@@ -140,3 +140,4 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * "Newton-X" Lischka ([framework for non-adiabatic dynamics](https://newtonx.org/), interfaced with a variety of engines)
 * "spartan" "wavefun.com" (uses Q-Chem for QM calculations)
 * "RMCprofile" "Tucker" (reverse Monte Carlo, no energy function)
+* Schroedinger (uses Quantum ESPRESSO, Desmond, MacroModel)
