@@ -2,83 +2,77 @@ A list of simulation engines that do not yet meet the relevance criterion of 50 
 
 In contrast to the atomistic.software collection, this watchlist does not aim to be exhaustive.
 
-### Simulation engines with >50 citations in 2024 (to be added to the list)
-
-- [ ] "priroda" "Laikov" (109)  - happy to add, but documentation web site is down http://wt.knc.ru/wiki/index.php/Priroda_Documentation
+### Simulation engines with >50 citations in 2025 (to be added to the list)
 
 
+- [ ] ABACUS (39) https://scholar.google.com/scholar?hl=en&as_sdt=2005&sciodt=0%2C5&cites=4751737877778511114&scipsc=&as_ylo=2025&as_yhi=2025
+- [ ] "ace-molecule" (50)
+- [ ] horton Verstraelen (77)
+- [ ] "beijing density functional" (63)
 
-### Simulation engines with 20-50 citations in 2024
 
+### Simulation engines with 20-50 citations in 2025
 
-* "ms2" vrabec (25)
-* "ORAC" Marchi OR Procacci (33)
-* "Gollum" Ferrer (42)
-* PWPAW OR ATOMPAW Holzwarth (41)
-* "MCCCS Towhee" (40)
-* BAGEL Shiozaki (46)
-* questaal (38)
-* "ace-molecule" (37)
-* "dftk" (23)
-* "cassandra" maginn (28)
-* CONQUEST "Miyazaki" "Bowler" (31)
-* "Jorgensen" "BOSS" "BOSS program" OR "BOSS software" OR "MCPRO" OR "Tirado-Rives" (30)
-* PARSEC Saad (37)
-* "neci" "booth" (19)
-* "BigDFT" (40)
-* "mdynamix" (29)
-* "galamost" (37)
-* samson samson-connect.net (17)
-* molgw (25)
-* horton Verstraelen (43)
-* "PAOFLOW" "Nardelli" (20)
-* exp-t eliav (23)
-* "FLOSIC" (23)
-* Qbox Gygi (33)
-* "dft-fe" gavini (34)
-* maps "scienomics" (35)
-* openatom (26)
-* "beijing density functional" (24)
-* ABACUS (39) https://scholar.google.com/scholar?hl=en&as_sdt=2005&sciodt=0%2C5&cites=4751737877778511114&scipsc=&as_ylo=2024&as_yhi=2024
+* openatom (45)
+* BAGEL Shiozaki (48)
+* "priroda" "Laikov" (45)  - http://wt.knc.ru/wiki/index.php/Priroda_Documentation](https://scholar.google.com/scholar?hl=en&as_sdt=2005&sciodt=0%2C5&as_ylo=2025&as_yhi=2025&cites=4751737877778511114&scipsc=&q=%22priroda%22+%22Laikov%22+&btnG=)
+* "ms2" vrabec (22)
+* "ORAC" Marchi OR Procacci (42)
+* "Gollum" Ferrer (34)
+* PWPAW OR ATOMPAW Holzwarth (30)
+* questaal (45)
+* "dftk" (40)
+* "cassandra" maginn (25)
+* CONQUEST "Miyazaki" "Bowler" (26)
+* "Jorgensen" "BOSS" "BOSS program" OR "BOSS software" OR "MCPRO" OR "Tirado-Rives" (22)
+* PARSEC Saad (45)
+* "BigDFT" (32)
+* "mdynamix" (28)
+* "galamost" (44)
+* samson samson-connect.net (16)
+* molgw (24)
+* "PAOFLOW" "Nardelli" (31)
+* Qbox Gygi (20)
+* "dft-fe" gavini (27)
+* maps "scienomics" (29)
+* "rescu" "guo" "dft" (23)
+* "aimpro" (22)
+* rspt alouani OR wills (31)
 
 
 ### Simulation engines with <20 citations in 2023 (still to be updated)
 
-- torchsim cohen (2)
-- "molly.jl" (3)
+* exp-t eliav (18)
+* "FLOSIC" (18)
+* "neci" "booth" (19)
+* "MCCCS Towhee" (16)
+* torchsim cohen (2)
+* "molly.jl" (3)
 * Q (10) https://scholar.google.com/scholar?cites=4371251031908136771&hl=en&as_sdt=0%2C5&as_ylo=2024&as_yhi=2024
 * NRLMOL Pederson (13)
 * "dacapo" "dft" (7)
 * "quantemol-n" (16)
-* chronusq (12)
-* "rescu" "guo" "dft" (16)
-* "quip" "csanyi" (11)
-* "serenity" "unsleber" (18)
-* "phase/0" azuma nims (4)
-* pyquante (6)
+* chronusq (8)
+* "quip" "csanyi" (7)
+* "serenity" "unsleber" (19)
+* "phase/0" azuma nims (5)
 * "openmd" "gezelter" (3)
-
-* rspt alouani OR wills (16)
 * Smeagol Lambert (10)
 * "gSAFT" (7)
 * scigress fqs (14)
-* "aimpro" (14)
-* imd trebin (9)
-* "mat3ra" OR "exabyte.io" (11)
-
-* veloxchem (14)
-* "LSDalton" (12)
+* imd trebin (4)
+* "mat3ra" OR "exabyte.io" (7)
+* veloxchem (17)
+* "LSDalton" (7)
 * abin slavicek (11)
 * empire margraf semiempirical
 * music gupta (10) https://scholar.google.com/scholar?hl=en&as_sdt=2005&sciodt=0%2C5&cites=17714024534335639668&scipsc=&as_ylo=2022&as_yhi=2022
-
 * dice umrigar (9)
 * hilapw (10)
 * helfem (3)
 * freeon challacombe (2)
-* "SPHInX" "DFT" Boeck (2)
-* juliachem (1)
-
+* "SPHInX" "DFT" Boeck (7)
+* juliachem (0)
 * "pqs-chem" (1)
 * rmg "real-space multigrid" (5)
 * votca-xtp (8)
@@ -97,7 +91,6 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * MPQC Janssen (0)
 * MOIL Elber (1)
 * ERKALE Lehtola (9)
-
 * "PLATO" Horsfield DFT (4)
 * "FEASST" Hatch (2)
 * "DL Monte" purton (5)
@@ -115,15 +108,13 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * abalone "agile molecule" (0)
 * GOMC nejahi (5)
 * "mrchem" (8)
-* "ezDyson" (10)
-
+* "ezDyson" (7)
 * "m-sparc" matlab (7)
 * pwdft.jl (2)
 * HelFEM (3)
 * x2dhf (1)
-* sparrow qcscine (6)
-* "hande-qmc" (8)
-
+* sparrow qcscine (0)
+* "hande-qmc" (4)
 * pwdft bylaska (2)
 * "[COSMOS](http://cosmos-software.de/)" "U Sternberg" (2)
 
