@@ -8,6 +8,7 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 - [ ] "ace-molecule" (50)
 - [ ] horton Verstraelen (77)
 - [ ] "beijing density functional" (63)
+- [ ] "DFT-FE" (53)
 
 
 ### Simulation engines with 20-50 citations in 2025
@@ -42,6 +43,8 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 
 ### Simulation engines with <20 citations in 2023 (still to be updated)
 
+* "AMDKIIT" (0)
+* "quantum masala" (0)
 * exp-t eliav (18)
 * "FLOSIC" (18)
 * "neci" "booth" (19)
