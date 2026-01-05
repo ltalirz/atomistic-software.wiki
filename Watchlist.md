@@ -44,6 +44,7 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 
 ### Simulation engines with <20 citations in 2023 (still to be updated)
 
+* pyfock (0)
 * "AMDKIIT" (0)
 * "quantum masala" (0)
 * exp-t eliav (18)
