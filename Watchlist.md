@@ -13,6 +13,7 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 
 ### Simulation engines with 20-50 citations in 2025
 
+* "sparc" Suryanarayana (30)
 * ABACUS (39) https://scholar.google.com/scholar?hl=en&as_sdt=2005&sciodt=0%2C5&cites=4751737877778511114&scipsc=&as_ylo=2025&as_yhi=2025
 * openatom (45)
 * BAGEL Shiozaki (48)
