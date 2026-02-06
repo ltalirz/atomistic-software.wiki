@@ -5,7 +5,7 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 ### Simulation engines with >50 citations in 2025 (to be added to the list)
 
 
-- [ ] "ace-molecule" (50)
+
 - [ ] horton Verstraelen (77)
 - [ ] "beijing density functional" (63)
 - [ ] "DFT-FE" (53)
@@ -122,6 +122,7 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * "hande-qmc" (4)
 * pwdft bylaska (2)
 * "[COSMOS](http://cosmos-software.de/)" "U Sternberg" (2)
+* "ace-molecule" (14) Note: recently, "ACE molecule" is used a lot in the context of "Angiotensin-Converting Enzyme". The [code](https://gitlab.com/aceteam.kaist/ACE-Molecule) has not been updated since 2020
 
 ### Out of scope
 
