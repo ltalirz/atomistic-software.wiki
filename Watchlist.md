@@ -5,14 +5,13 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 ### Simulation engines with >50 citations in 2025 (to be added to the list)
 
 
-
-- [ ] horton Verstraelen (77)
 - [ ] "beijing density functional" (63)
 - [ ] "DFT-FE" (53)
 
 
 ### Simulation engines with 20-50 citations in 2025
 
+* "horton" Verstraelen "quantum chemistry"  (29)
 * "sparc" Suryanarayana (30)
 * ABACUS (39) https://scholar.google.com/scholar?hl=en&as_sdt=2005&sciodt=0%2C5&cites=4751737877778511114&scipsc=&as_ylo=2025&as_yhi=2025
 * openatom (45)
