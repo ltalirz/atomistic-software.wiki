@@ -5,7 +5,7 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 ### Simulation engines with >50 citations in 2025 (to be added to the list)
 
 
-- [ ] "beijing density functional" (63)
+- [x] "beijing density functional" (63)
 - [ ] "DFT-FE" (53)
 
 
