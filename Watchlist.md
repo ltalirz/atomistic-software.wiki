@@ -121,6 +121,7 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * pwdft bylaska (2)
 * "[COSMOS](http://cosmos-software.de/)" "U Sternberg" (2)
 * "ace-molecule" (14) Note: recently, "ACE molecule" is used a lot in the context of "Angiotensin-Converting Enzyme". The [code](https://gitlab.com/aceteam.kaist/ACE-Molecule) has not been updated since 2020
+* kups https://github.com/cusp-ai-oss/kups
 
 ### Out of scope
 
