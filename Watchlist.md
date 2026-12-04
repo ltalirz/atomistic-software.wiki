@@ -43,6 +43,7 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * "ls1 mardyn" OR "ls1-mardyn" (26)
 * "Tinker-HP" inizan (23)
 * "Quantum Package" Scemama OR CIPSI (20)
+* "GENESIS" "ATDYN" OR "SPDYN" OR "CGDYN" (23)
 
 
 
