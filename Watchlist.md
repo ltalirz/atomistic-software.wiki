@@ -134,6 +134,9 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * "GENESIS" "ATDYN" OR "SPDYN" (9)
 * "gRASPA" snurr (9)
 * "TurboRVB" (17)
+* "vibe-qc" (6)
+* "Quantum 3xplorer" OR "camsai/q3" (1)
+* "ARES" "plane-wave" Rust Xie OR Ma (~2)
 
 ### Out of scope
 
@@ -149,3 +152,6 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * "spartan" "wavefun.com" (uses Q-Chem for QM calculations)
 * "RMCprofile" "Tucker" (reverse Monte Carlo, no energy function)
 * Schroedinger (uses Quantum ESPRESSO, Desmond, MacroModel)
+* SEAMM "simulation environment for atomistic and molecular modeling" (uses external simulation engines)
+* "block2" DMRG Chan (solver library, driven via PySCF)
+* netket (lattice models, no atomistic energy function)
