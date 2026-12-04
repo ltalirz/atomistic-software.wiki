@@ -5,13 +5,8 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 ### Simulation engines with >50 citations in 2025 (to be added to the list)
 
 - [x] "beijing density functional" (63)
-- [ ] "Tinker-HP" inizan (114)
-- [ ] "TurboRVB" (163)
-- [ ] "Quantum Package" Scemama OR CIPSI (236)
-- [ ] "ls1 mardyn" OR "ls1-mardyn" (275)
-- [ ] "DFTpy" OR "PROFESS" orbital-free (237)
-- [ ]  "FermiNet" OR "DeepQMC" (353)
-- [ ] "inq" Andrade "time-dependent density functional" (50)
+- [ ]  "FermiNet" OR "DeepQMC" (63)
+
 
 ### Simulation engines with 20-50 citations in 2025
 
@@ -45,9 +40,9 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * "aimpro" (22)
 * rspt alouani OR wills (31)
 
-
-* "GENESIS" "ATDYN" OR "SPDYN" (43)
-* "gRASPA" snurr (26)
+* "ls1 mardyn" OR "ls1-mardyn" (26)
+* "Tinker-HP" inizan (23)
+* "Quantum Package" Scemama OR CIPSI (20)
 
 
 
@@ -134,6 +129,11 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * "ace-molecule" (14) Note: recently, "ACE molecule" is used a lot in the context of "Angiotensin-Converting Enzyme". The [code](https://gitlab.com/aceteam.kaist/ACE-Molecule) has not been updated since 2020
 * kups https://github.com/cusp-ai-oss/kups
 * "timemachine" "differentiable" "free energy" (10)
+* "inq" Andrade "time-dependent density functional" (6)
+* "DFTpy" OR "PROFESS" orbital-free (13)
+* "GENESIS" "ATDYN" OR "SPDYN" (9)
+* "gRASPA" snurr (9)
+* "TurboRVB" (17)
 
 ### Out of scope
 
