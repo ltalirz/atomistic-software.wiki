@@ -5,7 +5,8 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 ### Simulation engines with >50 citations in 2025 (to be added to the list)
 
 - [x] "beijing density functional" (63)
-- [ ]  "FermiNet" OR "DeepQMC" (63)
+- [ ] "FermiNet" OR "Psiformer" Pfau (55)
+
 
 
 ### Simulation engines with 20-50 citations in 2025
@@ -44,7 +45,7 @@ In contrast to the atomistic.software collection, this watchlist does not aim to
 * "Tinker-HP" inizan (23)
 * "Quantum Package" Scemama OR CIPSI (20)
 * "GENESIS" "ATDYN" OR "SPDYN" OR "CGDYN" (23)
-
+* "DeepQMC" OR "PauliNet" (44)
 
 
 ### Simulation engines with <20 citations in 2023 (still to be updated)
